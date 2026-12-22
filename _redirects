@@ -1,0 +1,2 @@
+# Netlify: keep the backend source files and notes off the public website
+/backend/*  /404  404!

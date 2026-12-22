@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tronica City | 2 &amp; 3 BHK Luxury Apartments on Delhi–Dehradun Highway</title>
+<meta name="description" content="New launch in Tronica City, a government-planned integrated township on the Delhi–Dehradun Highway. 2 & 3 BHK apartments from 1,100 to 1,770 sq. ft. Pre-launch price ₹5,490/sq. ft.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0E3B2C; --green-2:#14523C; --green-dark:#08261C;
+  --gold:#C9A24E; --gold-light:#E3C27A; --gold-grad:linear-gradient(135deg,#E6C67E 0%,#C9A24E 55%,#A9822F 100%);
+  --cream:#FBF7EF; --cream-2:#F3ECDD; --ink:#1B2620; --muted:#5C675F; --line:#E4DACA;
+  --radius:16px; --shadow:0 12px 40px rgba(14,59,44,.10);
+  --serif:'Playfair Display',Georgia,serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif; --brand:'Cinzel',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit;font-size:inherit}
+.container{width:min(1200px,92%);margin-inline:auto}
+section{padding:96px 0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#8A6A24;margin-bottom:12px}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;color:var(--green-dark)}
+h2{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:16px}
+.section-head{text-align:center;max-width:720px;margin:0 auto 56px}
+.section-head p{color:var(--muted);font-size:1.05rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:10px;font-weight:700;border:2px solid transparent;background:transparent;color:inherit;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-gold{background:var(--gold-grad);color:var(--green-dark);box-shadow:0 8px 24px rgba(201,162,78,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(201,162,78,.45)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-2);transform:translateY(-2px)}
+.btn-outline{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.12)}
+.btn-block{width:100%}
+
+/* Top bar + header */
+.topbar{background:var(--green-dark);color:var(--gold-light);text-align:center;font-size:.9rem;font-weight:600;padding:9px 12px;letter-spacing:.02em}
+.topbar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,239,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:padding .25s}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0;transition:padding .25s}
+header.scrolled .nav{padding:8px 0}
+.logo{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo .l1{font-family:var(--brand);font-weight:700;font-size:1.65rem;color:var(--green);letter-spacing:.06em}
+.logo .l2{font-family:var(--brand);font-size:.78rem;color:#8A6A24;letter-spacing:.5em;margin-top:3px;padding-left:.5em;display:flex;align-items:center;gap:8px}
+.logo .l2::before,.logo .l2::after{content:"";width:18px;height:1px;background:var(--gold)}
+.menu{display:flex;gap:30px;font-weight:500}
+.menu a{position:relative;padding:4px 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .25s}
+.menu a:hover::after{width:100%}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.phone-pill{display:flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--line);border-radius:999px;font-weight:700;color:var(--green);background:#fff}
+.phone-pill svg{width:16px;height:16px;color:var(--gold)}
+.nav-cta .btn{padding:12px 20px}
+.burger{display:none;background:none;border:0;cursor:pointer;color:var(--green)}
+.burger svg{width:28px;height:28px}
+
+/* Hero */
+.hero{position:relative;padding:72px 0 88px;color:#fff;overflow:hidden;
+  /* Replace with a real render: linear-gradient(...overlay...), url('assets/hero.jpg') center/cover */
+  background:
+    radial-gradient(900px 500px at 85% 20%,rgba(201,162,78,.22),transparent 60%),
+    radial-gradient(700px 500px at 10% 100%,rgba(20,82,60,.9),transparent 70%),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 22px),
+    linear-gradient(120deg,#08261C 0%,#0E3B2C 55%,#14523C 100%)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border:1px solid rgba(227,194,122,.55);border-radius:999px;background:rgba(201,162,78,.14);color:var(--gold-light);font-weight:600;font-size:.92rem;margin-bottom:22px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 0 4px rgba(227,194,122,.25)}
+.hero h1{color:#fff;font-size:clamp(2.3rem,4.6vw,3.7rem);margin-bottom:20px}
+.hero h1 em{font-style:normal;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:1.15rem;color:rgba(255,255,255,.88);max-width:600px;margin-bottom:32px}
+.hero .lead b{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);backdrop-filter:blur(6px);margin-bottom:34px;max-width:640px}
+.stat{padding:20px 22px;border-right:1px solid rgba(255,255,255,.14)}
+.stat:last-child{border-right:0}
+.stat strong{display:block;font-size:1.55rem;color:var(--gold-light);font-weight:700;line-height:1.2}
+.stat span{font-size:.88rem;color:rgba(255,255,255,.75)}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+
+/* Form card */
+.form-card{background:var(--cream);color:var(--ink);border-radius:20px;padding:34px 32px;box-shadow:0 30px 80px rgba(0,0,0,.35);border-top:5px solid var(--gold)}
+.tag{display:inline-block;background:#F6E9C9;color:#7A5A16;font-size:.75rem;font-weight:700;letter-spacing:.12em;padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form-card h3{font-size:1.6rem;margin-bottom:6px}
+.form-card .sub{color:var(--muted);font-size:.95rem;margin-bottom:20px}
+.field{position:relative;margin-bottom:14px}
+.field input,.field select{width:100%;padding:15px 16px 15px 46px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E3B2C' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}
+.field input:focus,.field select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,78,.18)}
+.field svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#8A6A24;pointer-events:none}
+.field.invalid input,.field.invalid select{border-color:#C0392B}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.78rem;color:var(--muted);margin:4px 0 16px;line-height:1.45}
+.consent input{margin-top:3px;accent-color:var(--green);flex-shrink:0}
+.consent a{text-decoration:underline}
+.form-foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.form-foot span{display:flex;align-items:center;gap:6px}
+.form-foot svg{width:14px;height:14px;color:var(--green-2)}
+.form-success{display:none;text-align:center;padding:24px 0}
+.form-success .tick{width:64px;height:64px;border-radius:50%;background:var(--green);color:var(--gold-light);display:grid;place-items:center;margin:0 auto 16px}
+.form-success .tick svg{width:30px;height:30px}
+.form-success h4{font-family:var(--serif);font-size:1.4rem;color:var(--green-dark);margin-bottom:6px}
+.form-success p{color:var(--muted)}
+.extra{display:none}
+form[data-type=visit] .extra-visit,form[data-type=eoi] .extra-eoi{display:block}
+.field input[type=date]{min-height:52px;color:var(--ink)}
+.chip-label{font-size:.85rem;font-weight:700;color:var(--green-dark);margin:2px 0 8px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px;border-radius:12px}
+.chip{cursor:pointer}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:block;text-align:center;padding:13px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-weight:700;color:var(--green);transition:all .2s}
+.chip input:checked+span{background:var(--green);color:var(--gold-light);border-color:var(--green)}
+.chip input:focus-visible+span{box-shadow:0 0 0 4px rgba(201,162,78,.3)}
+.chips.invalid .chip span{border-color:#C0392B}
+.chip-note{font-size:.78rem;color:var(--muted);margin-bottom:12px;line-height:1.45}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.form-error{color:#B03A2E;font-size:.85rem;margin-top:10px;min-height:0}
+.form-error:empty{display:none}
+.form-error a{text-decoration:underline;font-weight:700}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+form.done .form-body{display:none}
+form.done .form-success{display:block}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-visual{position:relative}
+/* Shows only the text-free pool band of the creative (x 0–640, y 595–955). Swap for a real render. */
+.about-visual .frame{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/9;background:url('assets/creative.webp') 0 57.1%/175.3% auto no-repeat}
+.about-visual .frame::after{content:"Artist's impression";position:absolute;right:12px;top:12px;font-size:.72rem;background:rgba(0,0,0,.45);color:#fff;padding:4px 10px;border-radius:999px}
+.about-visual .float{position:absolute;left:-24px;bottom:-28px;background:var(--green);color:#fff;border-radius:16px;padding:22px 26px;border-left:4px solid var(--gold);box-shadow:var(--shadow)}
+.about-visual .float strong{display:block;font-family:var(--serif);font-size:2.4rem;color:var(--gold-light);line-height:1}
+.about-visual .float span{font-size:.95rem;opacity:.9}
+.about-copy p{color:var(--muted);font-size:1.07rem;margin-bottom:24px}
+.about-copy p b{color:var(--ink)}
+.checks{list-style:none;display:grid;gap:12px;margin-bottom:30px}
+.checks li{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:14px 18px;font-weight:600}
+.checks svg{width:20px;height:20px;color:var(--gold);flex-shrink:0}
+
+/* Highlights */
+.highlights{background:var(--cream-2)}
+.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.hl{background:#fff;border-radius:var(--radius);padding:30px 26px;border:1px solid var(--line);border-top:4px solid var(--gold);transition:transform .25s,box-shadow .25s}
+.hl:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.icon-box{width:56px;height:56px;border-radius:14px;background:var(--green);color:var(--gold-light);display:grid;place-items:center;margin-bottom:20px}
+.icon-box svg{width:26px;height:26px}
+.hl h3{font-family:var(--sans);font-size:1.2rem;font-weight:700;margin-bottom:8px}
+.hl p{color:var(--muted);font-size:.96rem}
+
+/* Pricing */
+.price-strip{display:grid;grid-template-columns:repeat(3,1fr);max-width:880px;margin:0 auto 48px;background:var(--green);border-radius:var(--radius);color:#fff;overflow:hidden}
+.price-strip div{padding:24px;text-align:center;border-right:1px solid rgba(255,255,255,.14)}
+.price-strip div:last-child{border-right:0}
+.price-strip small{display:block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:6px}
+.price-strip strong{font-family:var(--serif);font-size:2rem;color:var(--gold-light)}
+.price-strip strong s{font-size:1.2rem;opacity:.55;margin-right:6px}
+.price-strip em{display:block;font-style:normal;font-size:.85rem;color:rgba(255,255,255,.75)}
+.cfg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cfg{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 24px 24px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.cfg:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.cfg.featured{border:2px solid var(--gold)}
+.cfg .ribbon{position:absolute;top:-13px;left:24px;background:var(--gold-grad);color:var(--green-dark);font-size:.72rem;font-weight:800;letter-spacing:.1em;padding:5px 12px;border-radius:999px}
+.cfg h3{font-size:1.45rem;margin-bottom:4px}
+.cfg .type{color:var(--muted);font-size:.92rem;margin-bottom:18px;min-height:1.5em}
+.cfg .area{font-size:2rem;font-weight:700;color:var(--green);line-height:1}
+.cfg .area span{font-size:.95rem;font-weight:500;color:var(--muted)}
+.cfg dl{margin:20px 0 22px;border-top:1px solid var(--line)}
+.cfg dl div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.cfg dt{color:var(--muted)}
+.cfg dd{font-weight:700}
+.cfg dd.hi{color:#8A6A24}
+.cfg .btn{margin-top:auto;padding:13px 18px;font-size:.95rem}
+.note{text-align:center;color:var(--muted);font-size:.84rem;margin-top:24px}
+
+/* Payment plan */
+.payplan{background:var(--green-dark);color:#fff}
+.payplan h2{color:#fff}
+.payplan .section-head p{color:rgba(255,255,255,.75)}
+.payplan .eyebrow{color:var(--gold-light)}
+.eoi{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:48px}
+.eoi div{border:1px dashed rgba(227,194,122,.6);border-radius:12px;padding:14px 26px;text-align:center}
+.eoi small{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.eoi strong{font-size:1.35rem;color:var(--gold-light)}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.timeline::before{content:"";position:absolute;top:44px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--gold),rgba(201,162,78,.3))}
+.step{text-align:center;padding:0 10px;position:relative}
+.step .pct{width:88px;height:88px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:var(--green);border:2px solid var(--gold);font-family:var(--serif);font-size:1.7rem;font-weight:700;color:var(--gold-light);position:relative;z-index:1}
+.step h4{font-size:1.02rem;font-weight:700;margin-bottom:4px}
+.step p{font-size:.86rem;color:rgba(255,255,255,.65)}
+.payplan .cta-row{text-align:center;margin-top:52px}
+
+/* Amenities */
+.am-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.am{position:relative;margin:0;flex:0 0 calc((100% - 72px)/5);aspect-ratio:1/1;border-radius:var(--radius);overflow:hidden;background:var(--green);border:1px solid rgba(201,162,78,.25);box-shadow:0 10px 30px rgba(8,38,28,.12)}
+.am img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.am::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,38,28,0) 35%,rgba(8,38,28,.55) 65%,rgba(8,38,28,.92) 100%)}
+.am:hover img{transform:scale(1.07)}
+.am figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:16px 18px;color:#fff}
+.am figcaption svg{width:24px;height:24px;color:var(--gold-light);margin-bottom:6px;display:block}
+.am h3{font-family:var(--sans);font-size:1.02rem;font-weight:700;color:#fff;line-height:1.3}
+
+/* Location */
+.location{background:var(--cream-2)}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.loc-head p{color:var(--muted);font-size:1.05rem;margin-bottom:26px}
+.dist{display:grid;gap:10px;margin-bottom:34px}
+.dist div{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:15px 20px;font-weight:500}
+.dist b{color:var(--green);white-space:nowrap;margin-left:16px}
+.future h3{font-family:var(--sans);font-size:1.1rem;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.future h3 span{font-size:.7rem;background:var(--green);color:var(--gold-light);padding:4px 10px;border-radius:999px;letter-spacing:.1em}
+.future ul{list-style:none;display:grid;gap:10px}
+.future li{display:flex;gap:12px;color:var(--muted);font-size:.96rem}
+.future li svg{width:18px;height:18px;color:var(--gold);flex-shrink:0;margin-top:3px}
+.map{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);height:100%;min-height:520px}
+.map iframe{width:100%;height:100%;min-height:520px;border:0;display:block}
+
+/* FAQ */
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 24px}
+summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:700;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--gold);font-weight:400;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:20px}
+
+/* CTA band */
+.band{background:linear-gradient(110deg,var(--green) 0%,var(--green-2) 100%);border-top:3px solid var(--gold);padding:56px 0}
+.band .container{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.band h2{color:var(--gold-light);margin:0;font-size:clamp(1.6rem,3vw,2.3rem)}
+.band p{color:rgba(255,255,255,.8);margin-top:6px}
+
+/* Footer */
+footer{background:var(--green-dark);color:rgba(255,255,255,.78);padding:64px 0 28px;font-size:.95rem}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px;margin-bottom:40px}
+footer .logo{align-items:flex-start}
+footer .logo .l1{color:#fff}
+footer .logo .l2{color:var(--gold-light);padding-left:0}
+footer .logo .l2::before{display:none}
+footer h4{color:#fff;font-size:1.05rem;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer li{display:flex;gap:10px;align-items:flex-start}
+footer li svg{width:17px;height:17px;color:var(--gold);flex-shrink:0;margin-top:4px}
+.rera-box{margin-top:18px;border:1px solid rgba(227,194,122,.35);border-radius:12px;padding:14px 16px;font-size:.88rem}
+.rera-box b{color:var(--gold-light)}
+.disclaimer{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:.78rem;color:rgba(255,255,255,.55);line-height:1.6}
+.disclaimer p+p{margin-top:8px}
+.copy{text-align:center;margin-top:18px;font-size:.84rem;color:rgba(255,255,255,.55)}
+
+/* Floating + mobile bar */
+.wa{position:fixed;right:24px;bottom:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px}
+.mbar{display:none}
+
+/* Modal */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(8,38,28,.7);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal .form-card{width:min(460px,100%);position:relative;max-height:94vh;overflow:auto;animation:pop .25s ease}
+.modal .close{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:0;background:var(--cream-2);cursor:pointer;font-size:1.3rem;color:var(--green)}
+@keyframes pop{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1100px){
+  .menu{gap:20px;font-size:.95rem}
+  .phone-pill{display:none}
+  .cfg-grid,.hl-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  section{padding:72px 0}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 4%}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .menu a:last-child{border-bottom:0}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+  .hero{padding:48px 0 64px}
+  .hero-grid,.about-grid,.loc-grid{grid-template-columns:1fr;gap:44px}
+  .about-visual .float{left:16px;bottom:-24px}
+  .timeline{grid-template-columns:1fr;gap:18px;max-width:420px;margin:0 auto}
+  .timeline::before{top:0;bottom:0;left:43px;right:auto;width:2px;height:auto}
+  .step{display:grid;grid-template-columns:88px 1fr;gap:18px;text-align:left;align-items:center;padding:0}
+  .step .pct{margin:0}
+  .am-grid{flex-wrap:nowrap;justify-content:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .am{flex:0 0 42%;scroll-snap-align:start}
+  .foot-grid{grid-template-columns:1fr;gap:32px}
+  .map,.map iframe{min-height:360px}
+}
+@media (max-width:600px){
+  .topbar{font-size:.8rem}
+  .logo .l1{font-size:1.35rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:last-child{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14)}
+  .stat strong{font-size:1.3rem}
+  .hero-btns .btn{flex:1}
+  .form-card{padding:28px 22px}
+  .price-strip{grid-template-columns:1fr}
+  .price-strip div{border-right:0;border-bottom:1px solid rgba(255,255,255,.14);padding:14px;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:8px}
+  .price-strip small{margin:0}
+  .price-strip strong{font-size:1.5rem}
+  .price-strip em{display:none}
+  .cfg-grid,.hl-grid{grid-template-columns:1fr}
+  .am{flex-basis:62%}
+  .am figcaption{padding:14px}
+  .am figcaption svg{width:22px;height:22px;margin-bottom:4px}
+  .am h3{font-size:.95rem}
+  .band .container{flex-direction:column;align-items:flex-start}
+  .wa{display:none}
+  body{padding-bottom:64px}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--green-dark);border-top:2px solid var(--gold)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px;color:#fff;font-size:.78rem;font-weight:600;cursor:pointer}
+  .mbar a svg{width:20px;height:20px;color:var(--gold-light)}
+  .mbar a.wa-m svg{color:#25D366}
+  .mbar a.enq{background:var(--gold-grad);color:var(--green-dark)}
+  .mbar a.enq svg{color:var(--green-dark)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.4 3.8-7.5 8.5-7.5s8.5 3.1 8.5 7.5z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19 14 10"/></symbol>
+  <symbol id="i-gov" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5zM5 10v8m4.7-8v8m4.6-8v8M19 10v8M3 20h18"/></symbol>
+  <symbol id="i-road" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3 4 21M16 3l4 18M12 4v3m0 4v3m0 4v3"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 13h16M4 17h16M9 9h6"/></symbol>
+  <symbol id="i-city" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V8l6-3v16M11 21V3l8 4v14"/><path d="M14 10h2m-2 4h2m-8-3h.01M8 15h.01"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 6 10h3l-4 6h14l-4-6h3z"/><path d="M12 16v6"/></symbol>
+  <symbol id="i-pool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 18c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 22c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M8 14V5a2 2 0 0 1 4 0m4 9V5a2 2 0 0 0-4 0M8 8h8m-8 3h8"/></symbol>
+  <symbol id="i-club" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-5h6v5M9 12h.01M15 12h.01"/></symbol>
+  <symbol id="i-gym" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11"/></symbol>
+  <symbol id="i-games" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></symbol>
+  <symbol id="i-kids" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21 9 4l6 0 5 17M7 11h10M6 16h12"/></symbol>
+  <symbol id="i-run" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="2"/><path d="m6 21 4-6 3 2 1 4M9.5 9.5 13 8l3 4 3 1M13 8l-2 7"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-power" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 13.5h.01M15 13.5h.01M8 20l-2 2m10-2 2 2M8 16l-1 4h10l-1-4"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2a13.1 13.1 0 0 0 6.6 1.7c7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.2-.6-6-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.7C5 10 10 5.2 16 5.2S27 10 27 15.8 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5v-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5 0-.2-.3-.3-.6-.4z"/></symbol>
+</svg>
+
+<div class="topbar">New Launch · Pre-Launch Price <b>₹5,490/sq. ft.</b> for a limited period · Delhi–Dehradun Highway</div>
+
+<header id="header">
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="Tronica City home">
+      <span class="l1">TRONICA</span><span class="l2">CITY</span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#about">Overview</a>
+      <a href="#pricing">Price &amp; Plans</a>
+      <a href="#payment">Payment Plan</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#location">Location</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill js-tel" href="#"><svg><use href="#i-phone"/></svg><span class="js-phone-text"></span></a>
+      <button class="btn btn-gold" data-gate="Brochure"><svg><use href="#i-download"/></svg>Brochure</button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="badge"><span class="dot"></span>New Launch · Government-Planned Integrated Township</div>
+      <h1>Luxury 2 &amp; 3 BHK Residences at <em>Tronica City</em></h1>
+      <p class="lead">Spacious homes from <b>1,100 to 1,770 sq. ft.</b> on the <b>Delhi–Dehradun Highway</b>, with 70% open green area, a 2-acre central park and Mivan construction. Right at the Delhi border.</p>
+      <div class="stats">
+        <div class="stat"><strong>₹60.39 L*</strong><span>Starting price</span></div>
+        <div class="stat"><strong>₹5,490</strong><span>Per sq. ft. pre-launch</span></div>
+        <div class="stat"><strong>70%</strong><span>Open green area</span></div>
+      </div>
+      <div class="hero-btns">
+        <button class="btn btn-gold" data-gate="Site Visit">Book Site Visit<svg><use href="#i-arrow"/></svg></button>
+        <button class="btn btn-outline" data-gate="Price List">Get Price List</button>
+      </div>
+    </div>
+
+    <div class="form-card" id="enquire">
+      <span class="tag">PRE-LAUNCH PRICE · LIMITED UNITS</span>
+      <h3>Get Price List &amp; Brochure</h3>
+      <p class="sub">Lock in ₹5,490/sq. ft. before the launch price of ₹5,990.</p>
+      <form class="lead-form" data-type="brochure" data-source="Hero form" novalidate></form>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <div class="frame" role="img" aria-label="Artist's impression of the pool and residential towers"></div>
+      <div class="float"><strong>2 Acres</strong><span>Dedicated central park</span></div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">About the Project</span>
+      <h2>A New Address Where Delhi Meets Open Green Living</h2>
+      <p>Set inside <b>Tronica City</b>, a government-planned integrated township on the <b>Delhi–Dehradun Highway</b>, these 2 and 3 BHK residences pair modern architecture with wide open spaces. You get Delhi connectivity at a price well below the city.</p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>Advanced Mivan construction for strength and finish</li>
+        <li><svg><use href="#i-check"/></svg>70% open green spaces with a 2-acre central park</li>
+        <li><svg><use href="#i-check"/></svg>Just 2 km from the Eastern Peripheral Expressway</li>
+        <li><svg><use href="#i-check"/></svg>About 15 minutes' drive from Akshardham</li>
+      </ul>
+      <button class="btn btn-green" data-gate="Brochure"><svg><use href="#i-download"/></svg>Download Brochure</button>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Tronica City</span>
+      <h2>Project Highlights</h2>
+      <p>Planned infrastructure, a highway address and green space usually found only in premium projects.</p>
+    </div>
+    <div class="hl-grid">
+      <div class="hl reveal"><div class="icon-box"><svg><use href="#i-gov"/></svg></div><h3>Government-Planned Township</h3><p>Part of a planned integrated township developed under a government master plan.</p></div>
+      <div class="hl reveal"><div class="icon-box"><svg><use href="#i-road"/></svg></div><h3>0 km from Delhi</h3><p>On the Delhi–Dehradun Highway at the Delhi border, 2 km from the Eastern Peripheral Expressway.</p></div>
+      <div class="hl reveal"><div class="icon-box"><svg><use href="#i-leaf"/></svg></div><h3>70% Open Green Area</h3><p>Low built-up footprint with a 2-acre central park at the heart of the project.</p></div>
+      <div class="hl reveal"><div class="icon-box"><svg><use href="#i-build"/></svg></div><h3>Mivan Construction</h3><p>Aluminium formwork technology for a stronger structure, better finish and faster delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Configurations &amp; Price</span>
+      <h2>Choose Your Residence</h2>
+      <p>Four layouts from compact 2 BHK to a 3 BHK with a dressing room.</p>
+    </div>
+
+    <div class="price-strip reveal">
+      <div><small>Pre-launch price</small><strong>₹5,490</strong><em>per sq. ft.</em></div>
+      <div><small>Launch price</small><strong><s>₹5,990</s></strong><em>per sq. ft.</em></div>
+      <div><small>You save up to</small><strong>₹8.85 L</strong><em>on a 3 BHK + Dress</em></div>
+    </div>
+
+    <div class="cfg-grid">
+      <article class="cfg reveal">
+        <h3>2 BHK</h3><p class="type">2 bedrooms</p>
+        <div class="area">1,100 <span>sq. ft.</span></div>
+        <dl>
+          <div><dt>Pre-launch</dt><dd class="hi">₹60.39 L*</dd></div>
+          <div><dt>At launch</dt><dd>₹65.89 L*</dd></div>
+        </dl>
+        <button class="btn btn-green" data-gate="Floor Plan – 2 BHK (1,100 sq. ft.)">Get Floor Plan &amp; Cost Sheet</button>
+      </article>
+      <article class="cfg featured reveal">
+        <!-- Optional: <span class="ribbon">MOST POPULAR</span> (only if true) -->
+        <h3>2 BHK + Study</h3><p class="type">2 bedrooms with a study</p>
+        <div class="area">1,260 <span>sq. ft.</span></div>
+        <dl>
+          <div><dt>Pre-launch</dt><dd class="hi">₹69.17 L*</dd></div>
+          <div><dt>At launch</dt><dd>₹75.47 L*</dd></div>
+        </dl>
+        <button class="btn btn-gold" data-gate="Floor Plan – 2 BHK + Study (1,260 sq. ft.)">Get Floor Plan &amp; Cost Sheet</button>
+      </article>
+      <article class="cfg reveal">
+        <h3>3 BHK</h3><p class="type">3 bedrooms + 2 toilets</p>
+        <div class="area">1,435 <span>sq. ft.</span></div>
+        <dl>
+          <div><dt>Pre-launch</dt><dd class="hi">₹78.78 L*</dd></div>
+          <div><dt>At launch</dt><dd>₹85.96 L*</dd></div>
+        </dl>
+        <button class="btn btn-green" data-gate="Floor Plan – 3 BHK (1,435 sq. ft.)">Get Floor Plan &amp; Cost Sheet</button>
+      </article>
+      <article class="cfg reveal">
+        <h3>3 BHK + Dress</h3><p class="type">3 bedrooms + 3 toilets + dressing room</p>
+        <div class="area">1,770 <span>sq. ft.</span></div>
+        <dl>
+          <div><dt>Pre-launch</dt><dd class="hi">₹97.17 L*</dd></div>
+          <div><dt>At launch</dt><dd>₹1.06 Cr*</dd></div>
+        </dl>
+        <button class="btn btn-green" data-gate="Floor Plan – 3 BHK + Dress (1,770 sq. ft.)">Get Floor Plan &amp; Cost Sheet</button>
+      </article>
+    </div>
+    <p class="note">*Basic sale price = area × rate per sq. ft. Excludes PLC, parking, club membership, IFMS, GST, stamp duty and registration. Prices may change without notice.</p>
+  </div>
+</section>
+
+<!-- PAYMENT PLAN -->
+<section class="payplan" id="payment">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Builder's Pre-Launch Offer</span>
+      <h2>Pay as Construction Progresses</h2>
+      <p>A construction-linked plan, so your payments follow the building as it rises.</p>
+    </div>
+    <div class="eoi reveal">
+      <div><small>EOI amount</small><strong>₹2 Lakh</strong></div>
+      <div><small>or</small><strong>₹5 Lakh</strong></div>
+    </div>
+    <div class="timeline reveal">
+      <div class="step"><div class="pct">25%</div><div><h4>On RERA</h4><p>On RERA registration</p></div></div>
+      <div class="step"><div class="pct">25%</div><div><h4>Ground Floor</h4><p>On ground floor slab</p></div></div>
+      <div class="step"><div class="pct">25%</div><div><h4>Structure</h4><p>On completion of structure</p></div></div>
+      <div class="step"><div class="pct">15%</div><div><h4>Flooring</h4><p>On start of flooring</p></div></div>
+      <div class="step"><div class="pct">10%</div><div><h4>Possession</h4><p>On offer of possession</p></div></div>
+    </div>
+    <div class="cta-row"><button class="btn btn-gold" data-gate="EOI / Payment Plan">Reserve with EOI<svg><use href="#i-arrow"/></svg></button></div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Lifestyle</span>
+      <h2>World-Class Amenities</h2>
+      <p>Space to unwind, play and meet neighbours. [Add the full amenity list from the brochure.]</p>
+    </div>
+    <div class="am-grid">
+      <figure class="am reveal"><img src="assets/amenities/infinity-pool.jpg" alt="Infinity pool overlooking the sea" loading="lazy"><figcaption><svg><use href="#i-pool"/></svg><h3>Infinity Pool</h3></figcaption></figure>
+      <figure class="am reveal"><img src="assets/amenities/clubhouse.jpg" alt="Clubhouse lounge with tall windows" loading="lazy"><figcaption><svg><use href="#i-club"/></svg><h3>Clubhouse</h3></figcaption></figure>
+      <figure class="am reveal"><img src="assets/amenities/indoor-games.jpg" alt="Games room with a pool table" loading="lazy"><figcaption><svg><use href="#i-games"/></svg><h3>Indoor Games</h3></figcaption></figure>
+      <figure class="am reveal"><img src="assets/amenities/central-park.jpg" alt="Wide green park lawn with trees" loading="lazy"><figcaption><svg><use href="#i-tree"/></svg><h3>2-Acre Central Park</h3></figcaption></figure>
+      <figure class="am reveal"><img src="assets/amenities/kids-play-area.jpg" alt="Colourful children's playground" loading="lazy"><figcaption><svg><use href="#i-kids"/></svg><h3>Kids' Play Area</h3></figcaption></figure>
+      <figure class="am reveal"><img src="assets/amenities/mivan-construction.jpg" alt="Residential tower under construction with a crane" loading="lazy"><figcaption><svg><use href="#i-build"/></svg><h3>Advanced Mivan Construction</h3></figcaption></figure>
+      <figure class="am reveal"><img src="assets/amenities/modern-architecture.jpg" alt="Modern apartment towers with glass balconies" loading="lazy"><figcaption><svg><use href="#i-city"/></svg><h3>Modern Architecture &amp; Luxury Living</h3></figcaption></figure>
+    </div>
+    <p class="note">Images are representative and for illustration only.</p>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="container loc-grid">
+    <div class="loc-head reveal">
+      <span class="eyebrow">Location Advantage</span>
+      <h2>On the Delhi–Dehradun Highway</h2>
+      <p>At the Delhi border, with major expressways and proposed rail corridors close by.</p>
+      <div class="dist">
+        <div>Delhi border<b>0 km</b></div>
+        <div>Eastern Peripheral Expressway<b>2 km</b></div>
+        <div>Akshardham Temple<b>~15 min</b></div>
+        <div>Delhi–Dehradun Highway<b>On highway</b></div>
+      </div>
+      <div class="future">
+        <h3>Future Connectivity <span>PROPOSED</span></h3>
+        <ul>
+          <li><svg><use href="#i-train"/></svg>RRTS rail corridor: Shahdara – Tronica City – Baghpat/Baraut</li>
+          <li><svg><use href="#i-road"/></svg>UER-II extension from Alipur to Tronica City and on to Noida FNG</li>
+          <li><svg><use href="#i-road"/></svg>Elevated road from Signature Bridge to Tronica City</li>
+        </ul>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Map of Tronica City, Ghaziabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Tronica%20City%2C%20Loni%2C%20Ghaziabad%2C%20Uttar%20Pradesh&z=13&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Good to Know</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details open><summary>What is the starting price?</summary><p>The 2 BHK (1,100 sq. ft.) starts at about ₹60.39 lakh at the pre-launch rate of ₹5,490 per sq. ft. This is the basic sale price; taxes and other charges are extra.</p></details>
+      <details><summary>How much is the EOI, and is it refundable?</summary><p>The Expression of Interest is ₹2 lakh or ₹5 lakh. [Add the refund terms and timeline here.]</p></details>
+      <details><summary>Where exactly is Tronica City?</summary><p>Tronica City is a government-planned integrated township on the Delhi–Dehradun Highway in Ghaziabad district, Uttar Pradesh, at the Delhi border and about 2 km from the Eastern Peripheral Expressway.</p></details>
+      <details><summary>What is the payment plan?</summary><p>EOI of ₹2 or ₹5 lakh, then 25% on RERA registration, 25% on ground floor, 25% on structure, 15% on start of flooring and 10% on offer of possession.</p></details>
+      <details><summary>What is the RERA status and possession date?</summary><p>[Add the UP RERA registration number and the committed possession date once available.]</p></details>
+      <details><summary>Are home loans available?</summary><p>[List the banks that have approved or will approve the project.]</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="band">
+  <div class="container">
+    <div>
+      <h2>Planning a Site Visit This Weekend?</h2>
+      <p>See the location and sample layouts with our team.</p>
+    </div>
+    <button class="btn btn-gold" data-gate="Site Visit"><svg><use href="#i-calendar"/></svg>Book Free Site Visit</button>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="l1">TRONICA</span><span class="l2">CITY</span></div>
+        <p style="margin-top:14px">Luxury 2 &amp; 3 BHK apartments in Tronica City, Delhi–Dehradun Highway, Ghaziabad, Uttar Pradesh.</p>
+        <div class="rera-box">
+          <div><b>Project RERA No.:</b> [UPRERAPRJXXXXXX]</div>
+          <div><b>Agent RERA No.:</b> [UPRERAAGTXXXXXX]</div>
+          <div><b>Developer:</b> [Developer Name]</div>
+        </div>
+      </div>
+      <div>
+        <h4>Sales &amp; Site Visits</h4>
+        <ul>
+          <li><svg><use href="#i-phone"/></svg><a class="js-tel js-phone-text" href="#"></a></li>
+          <li><svg><use href="#i-mail"/></svg><a href="mailto:[email]">[sales email]</a></li>
+          <li><svg><use href="#i-pin"/></svg>[Site office address], Tronica City, Ghaziabad</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#pricing">Price &amp; Configurations</a></li>
+          <li><a href="#payment">Payment Plan</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p><b>Disclaimer:</b> This website is managed by [Company Name], an authorised channel partner of [Developer Name]. Images are artist's impressions. Specifications, prices, areas, amenities and connectivity are indicative and subject to change; distances and travel times are approximate. Future connectivity projects listed are proposals by government authorities and are not guaranteed. This is not an offer or contract. Please verify all details, including RERA registration, before purchase.</p>
+      <p>By submitting your details you agree to be contacted by phone, SMS, WhatsApp or email about this project, even if your number is on the DND registry.</p>
+    </div>
+    <p class="copy">© 2026 [Company Name]. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp (desktop) -->
+<a class="wa js-wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<!-- Mobile action bar -->
+<nav class="mbar" aria-label="Quick actions">
+  <a class="js-tel" href="#"><svg><use href="#i-phone"/></svg>Call</a>
+  <a class="js-wa wa-m" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="enq" data-gate="Price List"><svg><use href="#i-download"/></svg>Price List</a>
+</nav>
+
+<!-- Modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="form-card">
+    <button class="close" aria-label="Close">&times;</button>
+    <span class="tag" id="modal-tag">INSTANT ACCESS</span>
+    <h3 id="modal-title">Get Price List &amp; Brochure</h3>
+    <p class="sub" id="modal-sub">We'll send the price list and brochure to your WhatsApp.</p>
+    <form class="lead-form" data-type="brochure" data-source="Popup" novalidate></form>
+  </div>
+</div>
+
+<template id="form-tpl">
+  <div class="form-body">
+    <div class="field"><svg><use href="#i-user"/></svg><input name="name" type="text" placeholder="Full name *" autocomplete="name" maxlength="80" required></div>
+    <div class="field"><svg><use href="#i-phone"/></svg><input name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit WhatsApp number *" autocomplete="tel-national" required></div>
+    <div class="field"><svg><use href="#i-home"/></svg>
+      <select name="config" required>
+        <option value="" disabled selected>Interested in *</option>
+        <option>2 BHK – 1,100 sq. ft.</option>
+        <option>2 BHK + Study – 1,260 sq. ft.</option>
+        <option>3 BHK – 1,435 sq. ft.</option>
+        <option>3 BHK + Dress – 1,770 sq. ft.</option>
+      </select>
+    </div>
+    <div class="extra extra-visit">
+      <div class="field"><svg><use href="#i-calendar"/></svg><input name="visitDate" type="date" aria-label="Preferred visit date"></div>
+      <div class="field"><svg><use href="#i-clock"/></svg>
+        <select name="visitSlot" aria-label="Preferred time">
+          <option value="" disabled selected>Preferred time *</option>
+          <option>10:00 AM – 12:00 PM</option>
+          <option>12:00 PM – 2:00 PM</option>
+          <option>2:00 PM – 4:00 PM</option>
+          <option>4:00 PM – 6:00 PM</option>
+        </select>
+      </div>
+    </div>
+    <div class="extra extra-eoi">
+      <p class="chip-label">EOI amount *</p>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="eoiAmount" value="₹2 Lakh"><span>₹2 Lakh</span></label>
+        <label class="chip"><input type="radio" name="eoiAmount" value="₹5 Lakh"><span>₹5 Lakh</span></label>
+      </div>
+      <p class="chip-note">No payment is taken on this website. Our team will call you to complete the EOI.</p>
+    </div>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="consent"><input type="checkbox" name="consent" required checked> <span>I consent to be contacted by phone, SMS, WhatsApp or email about this project.</span></label>
+    <button class="btn btn-gold btn-block" type="submit">Get Price List &amp; Brochure</button>
+    <p class="form-error" role="alert"></p>
+    <div class="form-foot"><span><svg><use href="#i-lock"/></svg>No spam</span><span><svg><use href="#i-wa"/></svg>Sent on WhatsApp</span></div>
+  </div>
+  <div class="form-success" aria-live="polite">
+    <div class="tick"><svg><use href="#i-check"/></svg></div>
+    <h4 class="success-title">Thank you!</h4>
+    <p class="success-text">Our team will contact you shortly.</p>
+  </div>
+</template>
+
+<script>
+/* ===== EDIT THESE ===== */
+const CONFIG = {
+  phone: '+910000000000',          // sales number, with country code
+  phoneDisplay: '+91 00000 00000',
+  whatsapp: '910000000000',        // WhatsApp number, digits only
+  formEndpoint: '',                // Google Apps Script web app URL (see backend/SETUP.md). Empty = demo mode
+};
+/* ====================== */
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+
+// Contact links
+$$('.js-tel').forEach(a => a.href = 'tel:' + CONFIG.phone);
+$$('.js-phone-text').forEach(el => el.textContent = CONFIG.phoneDisplay);
+$$('.js-wa').forEach(a => a.href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent('Hi, I am interested in Tronica City 2 & 3 BHK apartments. Please share the price list.'));
+
+// Remember ad tracking parameters from the landing URL (sent with every lead)
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'];
+(() => {
+  const q = new URLSearchParams(location.search);
+  UTM_KEYS.forEach(k => { if (q.get(k)) sessionStorage.setItem('tc_' + k, q.get(k)); });
+})();
+
+// Header shrink + mobile menu
+const header = $('#header');
+addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 40), { passive: true });
+const burger = $('#burger'), menu = $('#menu');
+burger.addEventListener('click', () => {
+  const open = menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+});
+$$('#menu a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+// Build forms from template
+const tpl = $('#form-tpl');
+$$('.lead-form').forEach(f => f.appendChild(tpl.content.cloneNode(true)));
+
+// Site visit date limits: tomorrow to 60 days ahead
+const isoDate = d => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+$$('input[name=visitDate]').forEach(inp => {
+  const t = new Date(); t.setDate(t.getDate() + 1); inp.min = isoDate(t);
+  const m = new Date(); m.setDate(m.getDate() + 60); inp.max = isoDate(m);
+});
+const prettyDate = v => v ? new Date(v + 'T00:00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : '';
+
+// The three form types
+const TYPES = {
+  brochure: {
+    title: 'Get Price List & Brochure', tag: 'INSTANT ACCESS', btn: 'Send Me the Price List',
+    sub: "We'll send the price list and brochure to your WhatsApp.",
+    ok: () => ['Sent to your WhatsApp!', 'The price list and brochure for your selected home are on their way. Our team may also call you.'],
+    queued: () => ['Thank you!', 'Our team will share the price list and brochure with you shortly.']
+  },
+  visit: {
+    title: 'Book Your Free Site Visit', tag: 'SITE VISIT', btn: 'Request Site Visit',
+    sub: 'Pick a day and time. Our team will call to confirm.',
+    ok: d => ['Visit requested!', `We've received your request for ${prettyDate(d.visitDate)}, ${d.visitSlot}. Our team will call to confirm.`],
+    queued: d => ['Visit requested!', `We've received your request for ${prettyDate(d.visitDate)}, ${d.visitSlot}. Our team will call to confirm.`]
+  },
+  eoi: {
+    title: 'Reserve with EOI', tag: 'PRIORITY RESERVATION', btn: 'Reserve My Unit',
+    sub: 'Register your interest. Our team will call you to complete the EOI.',
+    ok: d => ['Reservation request received!', `Our team will call you shortly to complete your EOI of ${d.eoiAmount}.`],
+    queued: d => ['Reservation request received!', `Our team will call you shortly to complete your EOI of ${d.eoiAmount}.`]
+  }
+};
+const typeFor = context => context === 'Site Visit' ? 'visit' : context === 'EOI / Payment Plan' ? 'eoi' : 'brochure';
+
+function setFormType(form, type) {
+  form.dataset.type = type;
+  $('button[type=submit]', form).textContent = TYPES[type].btn;
+}
+$$('.lead-form').forEach(f => setFormType(f, f.dataset.type || 'brochure'));
+
+// Modal
+const modal = $('#modal'), modalForm = $('.lead-form', modal);
+let lastFocus = null;
+function openModal(context) {
+  lastFocus = document.activeElement;
+  const type = typeFor(context);
+  const T = TYPES[type];
+  modalForm.classList.remove('done');
+  modalForm.reset();
+  $$('.field.invalid, .chips.invalid', modalForm).forEach(el => el.classList.remove('invalid'));
+  $('.form-error', modalForm).textContent = '';
+  modalForm.dataset.source = 'Popup: ' + context;
+  setFormType(modalForm, type);
+  const isPlan = context.startsWith('Floor Plan');
+  $('#modal-title').textContent = isPlan ? 'Unlock Floor Plan & Cost Sheet' : T.title;
+  $('#modal-tag').textContent = isPlan ? context.replace('Floor Plan – ', '').toUpperCase() : T.tag;
+  $('#modal-sub').textContent = isPlan ? "We'll send the floor plan, cost sheet and brochure to your WhatsApp." : T.sub;
+  const sel = $('select[name=config]', modalForm);
+  const match = [...sel.options].find(o => context.includes(o.text.split(' – ')[1] || '@@'));
+  if (match) sel.value = match.text;
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => $('input', modalForm).focus(), 50);
+}
+function closeModal() {
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+  lastFocus && lastFocus.focus();
+}
+$$('[data-gate]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); openModal(b.dataset.gate); }));
+$('.close', modal).addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+// Auto popup once after 25 s (skip if already submitted)
+setTimeout(() => {
+  if (!sessionStorage.getItem('tc_lead') && !modal.classList.contains('open')) openModal('Price List');
+}, 25000);
+
+// Send a lead to the backend. Returns the backend's JSON, or {ok:true, demo:true} in demo mode.
+async function sendLead(data) {
+  if (!CONFIG.formEndpoint) {
+    console.info('Demo mode – lead not sent (set CONFIG.formEndpoint):', data);
+    return { ok: true, demo: true };
+  }
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 25000);
+  try {
+    // No custom headers: keeps this a "simple" request that Google Apps Script accepts cross-origin
+    const res = await fetch(CONFIG.formEndpoint, { method: 'POST', body: JSON.stringify(data), signal: ctrl.signal });
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Form validation + submit
+$$('.lead-form').forEach(form => {
+  const phone = $('input[name=phone]', form);
+  phone.addEventListener('input', () => phone.value = phone.value.replace(/\D/g, '').slice(0, 10));
+  $$('input, select', form).forEach(el => el.addEventListener('change', () => {
+    el.closest('.field, .chips')?.classList.remove('invalid');
+  }));
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const type = form.dataset.type;
+    const errBox = $('.form-error', form);
+    errBox.textContent = '';
+    let ok = true;
+    const check = (el, valid) => { el.closest('.field, .chips')?.classList.toggle('invalid', !valid); if (!valid) ok = false; };
+    check($('input[name=name]', form), $('input[name=name]', form).value.trim().length >= 2);
+    check(phone, /^[6-9]\d{9}$/.test(phone.value));
+    check($('select[name=config]', form), !!$('select[name=config]', form).value);
+    if (type === 'visit') {
+      const d = $('input[name=visitDate]', form);
+      check(d, !!d.value && d.value >= d.min && d.value <= d.max);
+      check($('select[name=visitSlot]', form), !!$('select[name=visitSlot]', form).value);
+    }
+    if (type === 'eoi') check($('.chips', form), !!$('input[name=eoiAmount]:checked', form));
+    const consent = $('input[name=consent]', form);
+    if (!consent.checked) { ok = false; errBox.textContent = 'Please tick the consent box so we can contact you.'; }
+    if (!ok) { if (!errBox.textContent) errBox.textContent = 'Please fill in the highlighted fields.'; return; }
+
+    const btn = $('button[type=submit]', form);
+    btn.disabled = true; btn.textContent = 'Sending…';
+    const fd = Object.fromEntries(new FormData(form));
+    const data = {
+      type,
+      name: fd.name.trim(),
+      phone: fd.phone,
+      config: fd.config,
+      visitDate: type === 'visit' ? fd.visitDate : '',
+      visitSlot: type === 'visit' ? fd.visitSlot : '',
+      eoiAmount: type === 'eoi' ? fd.eoiAmount : '',
+      consent: true,
+      website: fd.website || '',          // honeypot: real people leave this empty
+      source: form.dataset.source,
+      page: location.href.split('?')[0]
+    };
+    UTM_KEYS.forEach(k => { const v = sessionStorage.getItem('tc_' + k); if (v) data[k] = v; });
+
+    try {
+      const res = await sendLead(data);
+      if (!res || !res.ok) throw new Error(res && res.error || 'Server error');
+      const [title, text] = (res.whatsapp === 'sent' ? TYPES[type].ok : TYPES[type].queued)(data);
+      $('.success-title', form).textContent = title;
+      $('.success-text', form).textContent = text;
+      sessionStorage.setItem('tc_lead', '1');
+      form.classList.add('done');
+      if (window.gtag) gtag('event', 'generate_lead', { lead_type: type });
+      if (window.fbq) fbq('track', 'Lead', { content_name: type });
+    } catch (err) {
+      console.error(err);
+      errBox.innerHTML = 'Sorry, that didn\'t go through. Please try again, or call <a class="js-tel" href="tel:' + CONFIG.phone + '">' + CONFIG.phoneDisplay + '</a>.';
+    } finally {
+      btn.disabled = false;
+      btn.textContent = TYPES[type].btn;
+    }
+  });
+});
+
+// Reveal on scroll
+const io = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), { threshold: .12 });
+$$('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
