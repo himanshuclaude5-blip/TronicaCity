@@ -89,6 +89,16 @@ header.scrolled .nav{padding:8px 0}
 .tag{display:inline-block;background:#F6E9C9;color:#7A5A16;font-size:.75rem;font-weight:700;letter-spacing:.12em;padding:6px 12px;border-radius:6px;margin-bottom:12px}
 .form-card h3{font-size:1.6rem;margin-bottom:6px}
 .form-card .sub{color:var(--muted);font-size:.95rem;margin-bottom:20px}
+/* AI Autofunnel brochure form (iframe) */
+.af-card{padding:0;overflow:hidden;background:#fff;container-type:inline-size}
+.af-frame{display:block;width:100%;height:650px;border:0;background:#fff}
+@container (max-width:440px){.af-frame{height:720px}}
+.modal .af-card{width:min(520px,100%);overflow:hidden}
+.modal .af-card .af-frame{max-height:88vh}
+.modal .af-card .close{z-index:2}
+.modal .af-wrap{display:none}
+.modal.af-mode .af-wrap{display:block}
+.modal.af-mode .lead-card{display:none}
 .field{position:relative;margin-bottom:14px}
 .field input,.field select{width:100%;padding:15px 16px 15px 46px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;appearance:none}
 .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E3B2C' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}
@@ -400,12 +410,7 @@ footer li svg{width:17px;height:17px;color:var(--gold);flex-shrink:0;margin-top:
       </div>
     </div>
 
-    <div class="form-card" id="enquire">
-      <span class="tag">PRE-LAUNCH PRICE · LIMITED UNITS</span>
-      <h3>Get Price List &amp; Brochure</h3>
-      <p class="sub">Lock in ₹5,490/sq. ft. before the launch price of ₹5,990.</p>
-      <form class="lead-form" data-type="brochure" data-source="Hero form" novalidate></form>
-    </div>
+    <div class="form-card af-card" id="enquire" data-af-slot><!-- Get Price List & Brochure: AI Autofunnel form, loaded by script --></div>
   </div>
 </section>
 
@@ -659,7 +664,11 @@ footer li svg{width:17px;height:17px;color:var(--gold);flex-shrink:0;margin-top:
 
 <!-- Modal -->
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-  <div class="form-card">
+  <div class="form-card af-card af-wrap">
+    <button class="close" aria-label="Close">&times;</button>
+    <div data-af-modal></div>
+  </div>
+  <div class="form-card lead-card">
     <button class="close" aria-label="Close">&times;</button>
     <span class="tag" id="modal-tag">INSTANT ACCESS</span>
     <h3 id="modal-title">Get Price List &amp; Brochure</h3>
@@ -721,6 +730,7 @@ const CONFIG = {
   phoneDisplay: '+91 00000 00000',
   whatsapp: '910000000000',        // WhatsApp number, digits only
   formEndpoint: '',                // Google Apps Script web app URL (see backend/SETUP.md). Empty = demo mode
+  brochureFormUrl: 'https://app.aiautofunnel.com/form/tronica-enquiry-form', // AI Autofunnel form for Price List & Brochure (hero + brochure popups)
 };
 /* ====================== */
 
@@ -790,12 +800,58 @@ function setFormType(form, type) {
 }
 $$('.lead-form').forEach(f => setFormType(f, f.dataset.type || 'brochure'));
 
+// AI Autofunnel form embed (adapted from AI Autofunnel's embed code: passes page, referrer, UTM and Meta cookies to the form)
+const AF_UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+const afCookie = n => { const m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; };
+function afContext() {
+  const sp = new URLSearchParams(location.search), utm = {};
+  AF_UTM.forEach(k => { const v = sp.get(k) || sessionStorage.getItem('tc_' + k); if (v) utm[k] = v; });
+  return { source_type: 'external_site', source_url: location.href, page_title: document.title, referrer: document.referrer || '', utm_params: utm, fbp: afCookie('_fbp'), fbc: afCookie('_fbc') };
+}
+function afSrc() {
+  const x = afContext(), p = new URLSearchParams(), base = CONFIG.brochureFormUrl;
+  p.set('parent_source_type', x.source_type);
+  p.set('source_url', x.source_url);
+  if (x.referrer) p.set('parent_referrer', x.referrer);
+  if (x.page_title) p.set('parent_page_title', encodeURIComponent(x.page_title));
+  AF_UTM.forEach(k => { if (x.utm_params[k]) p.set('parent_' + k, x.utm_params[k]); });
+  if (x.fbp) p.set('parent_fbp', x.fbp);
+  if (x.fbc) p.set('parent_fbc', x.fbc);
+  return base + (base.includes('?') ? '&' : '?') + p.toString();
+}
+function makeAfFrame() {
+  const f = document.createElement('iframe');
+  f.className = 'af-frame';
+  f.title = 'Get Price List & Brochure';
+  f.src = afSrc();
+  f.setAttribute('referrerpolicy', 'unsafe-url');
+  return f;
+}
+// The form asks the page for its context (UTM etc.); answer only our own form frames
+addEventListener('message', e => {
+  if (!CONFIG.brochureFormUrl || !e.data || e.data.type !== 'analytics:context:request') return;
+  const origin = new URL(CONFIG.brochureFormUrl).origin;
+  if (e.origin !== origin) return;
+  const frame = $$('iframe.af-frame').find(f => f.contentWindow === e.source);
+  if (frame) frame.contentWindow.postMessage({ type: 'analytics:context:response', context: afContext() }, origin);
+});
+// Hero form
+if (CONFIG.brochureFormUrl) $$('[data-af-slot]').forEach(slot => slot.replaceChildren(makeAfFrame()));
+
 // Modal
 const modal = $('#modal'), modalForm = $('.lead-form', modal);
 let lastFocus = null;
 function openModal(context) {
   lastFocus = document.activeElement;
   const type = typeFor(context);
+  if (type === 'brochure' && CONFIG.brochureFormUrl) {
+    $('[data-af-modal]').replaceChildren(makeAfFrame());
+    modal.classList.add('af-mode', 'open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => $('.af-wrap .close', modal).focus(), 50);
+    return;
+  }
+  modal.classList.remove('af-mode');
   const T = TYPES[type];
   modalForm.classList.remove('done');
   modalForm.reset();
@@ -816,11 +872,12 @@ function openModal(context) {
 }
 function closeModal() {
   modal.classList.remove('open');
+  $('[data-af-modal]').replaceChildren();
   document.body.style.overflow = '';
   lastFocus && lastFocus.focus();
 }
 $$('[data-gate]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); openModal(b.dataset.gate); }));
-$('.close', modal).addEventListener('click', closeModal);
+$$('.close', modal).forEach(b => b.addEventListener('click', closeModal));
 modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
 
