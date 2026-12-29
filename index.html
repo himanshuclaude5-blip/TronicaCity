@@ -730,7 +730,8 @@ const CONFIG = {
   phoneDisplay: '+91 00000 00000',
   whatsapp: '910000000000',        // WhatsApp number, digits only
   formEndpoint: '',                // Google Apps Script web app URL (see backend/SETUP.md). Empty = demo mode
-  brochureFormUrl: 'https://app.aiautofunnel.com/form/tronica-enquiry-form', // AI Autofunnel form for Price List & Brochure (hero + brochure popups)
+  brochureFormUrl: 'https://app.aiautofunnel.com/form/tronica-enquiry-form', // AI Autofunnel enquiry form (hero + popups listed below)
+  afFormTypes: ['brochure', 'visit'],  // buttons that open the AI Autofunnel form: brochure/price list/floor plan, site visit. 'eoi' keeps the built-in form
 };
 /* ====================== */
 
@@ -822,7 +823,7 @@ function afSrc() {
 function makeAfFrame() {
   const f = document.createElement('iframe');
   f.className = 'af-frame';
-  f.title = 'Get Price List & Brochure';
+  f.title = 'Enquiry form';
   f.src = afSrc();
   f.setAttribute('referrerpolicy', 'unsafe-url');
   return f;
@@ -844,7 +845,7 @@ let lastFocus = null;
 function openModal(context) {
   lastFocus = document.activeElement;
   const type = typeFor(context);
-  if (type === 'brochure' && CONFIG.brochureFormUrl) {
+  if (CONFIG.brochureFormUrl && CONFIG.afFormTypes.includes(type)) {
     $('[data-af-modal]').replaceChildren(makeAfFrame());
     modal.classList.add('af-mode', 'open');
     document.body.style.overflow = 'hidden';
